@@ -1,9 +1,8 @@
 package app;
 
-// Кастомний виняток
-public class FundsException extends  {
+public class FundsException extends Exception {
 
     public FundsException(String message) {
-        super();
+        super(message);
     }
 }

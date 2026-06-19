@@ -29,3 +29,4 @@ bin/
 ### Mac OS ###
 .DS_Store
 /.idea/
+/HW8.1_Funds_Validator.iml
