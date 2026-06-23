@@ -23,7 +23,7 @@ public class Main {
     }
 
     private static BigDecimal getAmount(Scanner scanner) {
-        BigDecimal amount = new BigDecimal("0.00");
+        BigDecimal amount = BigDecimal.ZERO;
         do {
             System.out.println("Enter purchase amount, USD: ");
             while (!scanner.hasNextDouble()) {
